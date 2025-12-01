@@ -17,7 +17,7 @@ The repository contains solutions for two main optimization challenges:
 
 * **Python:** Main programming language.
 * **Pandas:** For data manipulation and loading CSV datasets.
-* **Optimization Libraries:** (Scipy / Gurobi / PuLP) *[Note: Check which library you used in the notebook and keep only that one here]*
+* **Optimization Libraries:** Gurobi
 * **Jupyter Notebook:** Interactive environment for analysis and modeling.
 
 ## 📂 Dataset Structure
